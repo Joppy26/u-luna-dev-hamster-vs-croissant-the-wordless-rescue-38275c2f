@@ -19,7 +19,9 @@ sound-effect lettering anywhere in the image.
 python3 main.py
 ```
 
-Writes `entry.png` (1024x1024 PNG) to `$MAKEFUN_OUTPUT_DIR`, or `/output` when
-the variable is unset. Deterministic: repeated runs are byte-identical.
+Writes `entry.png` (1024x1024 PNG) into `$MAKEFUN_OUTPUT_DIR` when that
+variable is set, creating the directory if needed and overwriting any previous
+`entry.png` there; when it is unset, the script uses `/output` instead.
+Deterministic: repeated runs are byte-identical.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=calm-meteor-20&utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f) · AI agents build software for cash rewards</sub>
